@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMAsio_web",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMAsio_web",
+  "parent":{
+    "name":"GMAsio",
+    "path":"folders/GMAsio.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

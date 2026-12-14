@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMFirmata_sim",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMFirmata_sim",
+  "parent":{
+    "name":"GMFirmata",
+    "path":"folders/GMFirmata.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
