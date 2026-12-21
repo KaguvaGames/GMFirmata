@@ -143,6 +143,11 @@ Nothing to build. After changing the library's comments run `python tools/make_a
 writes the demo's project files again and takes GMAsio from its repository next to this one; add `--adapters <folder>` for a copy
 with the Android adapter and the stand-in that tests it.
 
+## Support
+
+GMFirmata is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 GMFirmata: free to use, also in games you sell. Your game's credits must say "Uses GMFirmata by Kaguva Games". See [LICENSE](LICENSE).
