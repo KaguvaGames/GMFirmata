@@ -22,6 +22,19 @@ x = firmata_analog_read_unit(board, firmata_analog_pin(board, 0)) * room_width;
 firmata_close(board);
 ```
 
+## When to use it
+
+**A good choice for:**
+
+- Buttons, knobs, lights and servos on an Arduino as part of your game, with only GML to write.
+- Trying your idea before you buy parts: a pretend Arduino runs inside the game on every platform.
+
+**Better with something else:**
+
+- A board with its own program that sends its own messages: GMAsio reads and writes the serial port directly.
+- Boards that only act as a keyboard or a controller: GameMaker reads them itself, with no extension.
+- An event or exhibit with no time for trials: only the pretend board was tested so far, never a real Arduino.
+
 ## Quick start
 
 1. Put the sketch on the board, once: Arduino IDE > File > Examples > **Firmata > StandardFirmata** > Upload. Then close
