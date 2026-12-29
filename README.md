@@ -158,9 +158,9 @@ with the Android adapter and the stand-in that tests it.
 
 ## Support
 
-GMFirmata is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMFirmata is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-GMFirmata: free to use, also in games you sell. Your game's credits must say "Uses GMFirmata by Kaguva Games". See [LICENSE](LICENSE).
+GMFirmata: free to use, also in games you sell. Your game's credits must say "Uses GMFirmata by Kaguva". See [LICENSE](LICENSE).
